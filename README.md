@@ -1,2 +1,2 @@
-# TORA
-TORA — Auditable AI research for investment firms. Every claim sourced. Every step logged. Built for firms that can't afford a black box.
+# OPPA
+Multi-agent AI research pipeline (Python, Flask, Claude, Tavily). It started as OPPA, an opportunity-finding agent, and I'm now turning it into TORA: auditable research for small investment firms, with every claim sourced and every step logged.
