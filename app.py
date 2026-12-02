@@ -195,7 +195,6 @@ FRANK'S IMMUTABLE PROFILE (always apply as a hard filter — these are permanent
 - Age: 18. First-mover advantage comes from speed and audacity, not resources.
 - Capital: Effectively $0. Every opportunity must be validatable before spending money.
 - Technical: Fluent in Python/Flask, AI APIs (Anthropic, Tavily, etc.), can ship a working product solo in under 2 weeks.
-- Network: Notre Dame ecosystem (starting fall), Sator Grove Operations internship (summer — COO-level access to real operational workflows most builders never see), Trinity Academy alumni network.
 - Time: ~15 hrs/week during school, full-time available this summer (priority window).
 - Business context: Headed to Mendoza Sheedy Program (Strategy, Economics, Analytics, Entrepreneurship) — bias toward opportunities that teach while earning.
 - Edge: AI-native at 18. He can build and deploy what most consultants only PowerPoint about.
